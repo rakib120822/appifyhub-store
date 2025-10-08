@@ -1,0 +1,290 @@
+[
+  {
+    "image": "https://cdn-1.webcatalog.io/catalog/chat-plus/chat-plus-social-preview.png?v=1714781103720",
+    "title": "ChatPlus",
+    "companyName": "NovaTech Ltd.",
+    "id": 1,
+    "description": "An AI-powered messaging app that helps you connect smarter with friends and colleagues.",
+    "size": 54,
+    "reviews": 18542,
+    "ratingAvg": 4.6,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 842 },
+      { "name": "2 star", "count": 1064 },
+      { "name": "3 star", "count": 2543 },
+      { "name": "4 star", "count": 5721 },
+      { "name": "5 star", "count": 8392 }
+    ]
+  },
+  {
+    "image": "https://www.pixelplay.com/wp-content/uploads/2024/02/Pixel-play-games-organization-logo.png",
+    "title": "PixelPlay",
+    "companyName": "Gaming Studio X",
+    "id": 2,
+    "description": "A fun and addictive pixel-style arcade game with hundreds of unique levels.",
+    "size": 128,
+    "reviews": 75412,
+    "ratingAvg": 4.3,
+    "downloads": 20000000,
+    "ratings": [
+      { "name": "1 star", "count": 3512 },
+      { "name": "2 star", "count": 4521 },
+      { "name": "3 star", "count": 11032 },
+      { "name": "4 star", "count": 20421 },
+      { "name": "5 star", "count": 35926 }
+    ]
+  },
+  {
+    "image": "https://logocowboy.com/wp-content/uploads/2022/08/fitmate2022.png",
+    "title": "FitMate",
+    "companyName": "ActiveLife Co.",
+    "id": 3,
+    "description": "Track workouts, calories, and progress with personalized fitness plans.",
+    "size": 92,
+    "reviews": 35120,
+    "ratingAvg": 4.7,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 912 },
+      { "name": "2 star", "count": 1241 },
+      { "name": "3 star", "count": 2485 },
+      { "name": "4 star", "count": 6204 },
+      { "name": "5 star", "count": 24378 }
+    ]
+  },
+  {
+    "image": "https://cdn3.vectorstock.com/i/1000x1000/91/42/sound-wave-logo-design-concept-vector-48839142.jpg",
+    "title": "SoundWave",
+    "companyName": "EchoMedia",
+    "id": 4,
+    "description": "Stream your favorite music and podcasts anywhere, anytime with SoundWave.",
+    "size": 74,
+    "reviews": 125876,
+    "ratingAvg": 4.5,
+    "downloads": 35000000,
+    "ratings": [
+      { "name": "1 star", "count": 6321 },
+      { "name": "2 star", "count": 8234 },
+      { "name": "3 star", "count": 15213 },
+      { "name": "4 star", "count": 32001 },
+      { "name": "5 star", "count": 64207 }
+    ]
+  },
+  {
+    "image": "https://mir-s3-cdn-cf.behance.net/projects/404/15087687.5489104b21870.jpg",
+    "title": "SnapShop",
+    "companyName": "BuyMore Inc.",
+    "id": 5,
+    "description": "A modern e-commerce app to browse and buy your favorite fashion and gadgets.",
+    "size": 102,
+    "reviews": 98231,
+    "ratingAvg": 4.2,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 7523 },
+      { "name": "2 star", "count": 8214 },
+      { "name": "3 star", "count": 10234 },
+      { "name": "4 star", "count": 21423 },
+      { "name": "5 star", "count": 50837 }
+    ]
+  },
+  {
+    "image": "https://img.freepik.com/premium-vector/online-learn-logo-designs-concept-vector-brain-logo-template_7649-1158.jpg?semt=ais_hybrid&w=740&q=80",
+    "title": "Learnly",
+    "companyName": "EduWorld",
+    "id": 6,
+    "description": "Learn coding, design, and business skills with interactive lessons and quizzes.",
+    "size": 61,
+    "reviews": 28901,
+    "ratingAvg": 4.8,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 321 },
+      { "name": "2 star", "count": 412 },
+      { "name": "3 star", "count": 1220 },
+      { "name": "4 star", "count": 4512 },
+      { "name": "5 star", "count": 22436 }
+    ]
+  },
+  {
+    "image": "https://www.logodee.com/wp-content/uploads/2022/10/Creative-detailed-travel-logo-vector-free-download.jpg",
+    "title": "TravelGo",
+    "companyName": "SkyBound Ltd.",
+    "id": 7,
+    "description": "Find the best flight deals, hotels, and travel experiences all in one place.",
+    "size": 86,
+    "reviews": 67890,
+    "ratingAvg": 4.4,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 2312 },
+      { "name": "2 star", "count": 3541 },
+      { "name": "3 star", "count": 7034 },
+      { "name": "4 star", "count": 16201 },
+      { "name": "5 star", "count": 43802 }
+    ]
+  },
+  {
+    "image": "https://lh3.googleusercontent.com/89ToU5ovx_nyJIPGpWU_OXcu5yH2C-xgdeP_rOM0ZEEdE3vhw3rUOUYWLZJuwFW42qVA-SoQOv2vMVkyuROspeI6g8PwsJefPjON7q4",
+    "title": "Foodzy",
+    "companyName": "TastyHub",
+    "id": 8,
+    "description": "Order delicious meals from nearby restaurants and get them delivered fast.",
+    "size": 110,
+    "reviews": 120432,
+    "ratingAvg": 4.3,
+    "downloads": 22000000,
+    "ratings": [
+      { "name": "1 star", "count": 8231 },
+      { "name": "2 star", "count": 9420 },
+      { "name": "3 star", "count": 14102 },
+      { "name": "4 star", "count": 30412 },
+      { "name": "5 star", "count": 58467 }
+    ]
+  },
+  {
+    "image": "https://media.istockphoto.com/id/1312319385/vector/camera-photography-logo-icon-design-vector.jpg?s=612x612&w=0&k=20&c=3UAxKf0J4dgrqjRIrJM8sbfXBAVgrgLfGOGxIZxa0U4=",
+    "title": "Photora",
+    "companyName": "PixelCraft",
+    "id": 9,
+    "description": "Edit and enhance your photos with AI filters, effects, and background tools.",
+    "size": 89,
+    "reviews": 64213,
+    "ratingAvg": 4.6,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 1452 },
+      { "name": "2 star", "count": 2321 },
+      { "name": "3 star", "count": 5243 },
+      { "name": "4 star", "count": 14123 },
+      { "name": "5 star", "count": 41074 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMCchbU7jRY0Cw-psoZ0ih2jXmX9faB7ZCdA&s",
+    "title": "TaskFlow",
+    "companyName": "ProductiveApps",
+    "id": 10,
+    "description": "Boost your productivity with smart task management and habit tracking tools.",
+    "size": 67,
+    "reviews": 28431,
+    "ratingAvg": 4.7,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 523 },
+      { "name": "2 star", "count": 812 },
+      { "name": "3 star", "count": 1320 },
+      { "name": "4 star", "count": 4352 },
+      { "name": "5 star", "count": 21424 }
+    ]
+  },
+  {
+    "image": "https://thumbs.dreamstime.com/b/mental-health-care-logo-vector-design-head-leaf-hand-template-icon-medical-teraphy-psychotherapy-sign-symbol-167310943.jpg",
+    "title": "MindCalm",
+    "companyName": "WellnessTech",
+    "id": 11,
+    "description": "Relax and meditate with guided sessions, music, and mindfulness exercises.",
+    "size": 58,
+    "reviews": 17432,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 204 },
+      { "name": "2 star", "count": 301 },
+      { "name": "3 star", "count": 812 },
+      { "name": "4 star", "count": 3621 },
+      { "name": "5 star", "count": 12494 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/thYyOWfuogFCq0dY7oZmxjQm7I99X0Ame1bXVzoNkvlqPhOIpVhCOXv-C8BR7hh8Epc",
+    "title": "SecureVault",
+    "companyName": "CyberSafe Corp.",
+    "id": 12,
+    "description": "Keep your passwords, notes, and private data protected with military-grade encryption.",
+    "size": 45,
+    "reviews": 22130,
+    "ratingAvg": 4.5,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 621 },
+      { "name": "2 star", "count": 842 },
+      { "name": "3 star", "count": 2011 },
+      { "name": "4 star", "count": 5543 },
+      { "name": "5 star", "count": 13013 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTGG_jCCISNXAXPpaY8BybP4-bYmcm8Wr85A&s",
+    "title": "BookZone",
+    "companyName": "Readify Inc.",
+    "id": 13,
+    "description": "Access thousands of free and premium e-books and audiobooks in one app.",
+    "size": 73,
+    "reviews": 41320,
+    "ratingAvg": 4.6,
+    "downloads": 7500000,
+    "ratings": [
+      { "name": "1 star", "count": 1251 },
+      { "name": "2 star", "count": 2012 },
+      { "name": "3 star", "count": 5241 },
+      { "name": "4 star", "count": 101142 },
+      { "name": "5 star", "count": 22774 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/23/65/4b236571-6224-ab78-bb0a-c7dc223cf5d3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x600wa.png",
+    "title": "StockSmart",
+    "companyName": "FinVision",
+    "id": 14,
+    "description": "Track your portfolio, get stock alerts, and follow live market updates.",
+    "size": 79,
+    "reviews": 35121,
+    "ratingAvg": 4.4,
+    "downloads": 6200000,
+    "ratings": [
+      { "name": "1 star", "count": 1921 },
+      { "name": "2 star", "count": 2534 },
+      { "name": "3 star", "count": 6212 },
+      { "name": "4 star", "count": 9023 },
+      { "name": "5 star", "count": 15431 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShj_bnvpPG6sKf9qYTICfM_C7SVUvuH1yooA&s",
+    "title": "CineMate",
+    "companyName": "StreamLab Studios",
+    "id": 15,
+    "description": "Watch your favorite movies and TV shows anytime with personalized recommendations.",
+    "size": 120,
+    "reviews": 150432,
+    "ratingAvg": 4.5,
+    "downloads": 40000000,
+    "ratings": [
+      { "name": "1 star", "count": 7214 },
+      { "name": "2 star", "count": 9543 },
+      { "name": "3 star", "count": 15214 },
+      { "name": "4 star", "count": 34215 },
+      { "name": "5 star", "count": 84146 }
+    ]
+  },
+  {
+    "image": "https://img.freepik.com/premium-vector/creative-notepad-vector-logo-design_1167849-2353.jpg?semt=ais_hybrid&w=740&q=80",
+    "title": "Notesy",
+    "companyName": "CloudSync Apps",
+    "id": 16,
+    "description": "Take organized notes, sync across devices, and never lose your thoughts again.",
+    "size": 49,
+    "reviews": 26843,
+    "ratingAvg": 4.6,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 431 },
+      { "name": "2 star", "count": 631 },
+      { "name": "3 star", "count": 1431 },
+      { "name": "4 star", "count": 5241 },
+      { "name": "5 star", "count": 19109 }
+    ]
+  }
+]
