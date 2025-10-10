@@ -4,7 +4,9 @@ import MainLayout from "../Layouts/MainLayout";
 import Products from "../Pages/Products/Products";
 import InstallationPge from "../Pages/Installation/InstallationPage";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
-import errorImg from "../assets/error-404.png";
+import AppErrorPage from "../Pages/ErrorPage/AppErrorPage";
+
+
 
 export const router = createBrowserRouter([
   {
@@ -24,9 +26,14 @@ export const router = createBrowserRouter([
         Component: InstallationPge,
       },
       {
-        path: "/*",
-        element: <ErrorPage errorImg={errorImg} type={"Page"}/>,
+        path:"/noapps",
+         element: <AppErrorPage />,
       },
+      {
+        path: "/*",
+        element: <ErrorPage />,
+      },
+      
       
     ],
   },
