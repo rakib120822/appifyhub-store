@@ -1,27 +1,33 @@
 import { createBrowserRouter } from "react-router";
 import Home from "../Pages/Home/Home";
-import MainLayout from "../Layouts/MainLayout"
+import MainLayout from "../Layouts/MainLayout";
 import Products from "../Pages/Products/Products";
-import InstallationPge from "../Pages/Installation/InstallationPage"
+import InstallationPge from "../Pages/Installation/InstallationPage";
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
+import errorImg from "../assets/error-404.png";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <MainLayout/>,
-    children:[
-        {
-            index:true,
-            Component:Home,
-        },
-        {
-            path: "/apps",
-            Component: Products,
-        },
-        {
-            path: '/installation',
-            Component: InstallationPge,
-        }
-
-    ]
+    element: <MainLayout />,
+    children: [
+      {
+        index: true,
+        Component: Home,
+      },
+      {
+        path: "/apps",
+        Component: Products,
+      },
+      {
+        path: "/installation",
+        Component: InstallationPge,
+      },
+      {
+        path: "/*",
+        element: <ErrorPage errorImg={errorImg} type={"Page"}/>,
+      },
+      
+    ],
   },
 ]);
