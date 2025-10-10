@@ -5,13 +5,15 @@ import Products from "../Pages/Products/Products";
 import InstallationPge from "../Pages/Installation/InstallationPage";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import AppErrorPage from "../Pages/ErrorPage/AppErrorPage";
+import { Component } from "lucide-react";
+import AppDetails from "../Pages/AppDetails/AppDetails";
 
 
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <MainLayout />,
+    Component: MainLayout ,
     children: [
       {
         index: true,
@@ -22,16 +24,20 @@ export const router = createBrowserRouter([
         Component: Products,
       },
       {
+        path:"/appdetails/:id",
+        Component: AppDetails,
+      },
+      {
         path: "/installation",
         Component: InstallationPge,
       },
       {
         path:"/noapps",
-         element: <AppErrorPage />,
+         Component: AppErrorPage ,
       },
       {
         path: "/*",
-        element: <ErrorPage />,
+        Component: ErrorPage ,
       },
       
       

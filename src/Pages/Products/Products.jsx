@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import useFetchData from "../../hooks/useFetchData";
+import useFetchData from "../../hooks/useProductData";
 import ProductCard from "../../Components/ProductCard";
 import { useNavigate } from "react-router";
 
@@ -30,7 +30,7 @@ function Products() {
         </p>
       </div>
       <div className=" flex justify-between items-center mb-10">
-        <span>({products.length}) Apps Found</span>
+        <span>({allProducts.length}) Apps Found</span>
         <label className="floating-label">
           <span>Apps</span>
           <input

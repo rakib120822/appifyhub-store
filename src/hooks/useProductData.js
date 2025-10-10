@@ -1,7 +1,7 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 
-const useFetchData = () => {
+const useProductData = () => {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error , setError] = useState(null);
@@ -17,4 +17,4 @@ const useFetchData = () => {
   return {products,loading,error}
 };
 
-export default useFetchData;
+export default useProductData;

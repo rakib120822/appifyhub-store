@@ -1,10 +1,12 @@
+import { useNavigate } from "react-router";
 import downloadImg from "../assets/icon-downloads.png";
 import ratingImg from "../assets/icon-ratings.png";
 
 function ProductCard({ product }) {
-  const { image, title, ratingAvg, downloads } = product;
+  const navigate = useNavigate();
+  const { image, title, ratingAvg, downloads,id } = product;
   return (
-    <div className=" flex flex-col text-center  p-3 rounded-xl shadow-md hover:scale-105 transition ease-in-out duration-300">
+    <div onClick={()=> navigate(`/appdetails/${id}`)} className=" flex flex-col text-center  p-3 rounded-xl shadow-md hover:scale-105 transition ease-in-out duration-300">
       <div className="flex-1">
         <img
           src={image}

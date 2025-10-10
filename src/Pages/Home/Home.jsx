@@ -2,7 +2,7 @@ import playStoreImg from "../../assets/googlePlayStore.webp";
 import appStoreImg from "../../assets/appStore.jpg";
 import heroImg from "../../assets/hero.png";
 import ProductCard from "../../Components/ProductCard";
-import useFetchData from "../../hooks/useFetchData";
+import useFetchData from "../../hooks/useProductData";
 import { useNavigate } from "react-router";
 
 function Home() {
