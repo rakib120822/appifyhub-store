@@ -95,8 +95,8 @@ function Home() {
         </div>
         <div className="grid grid-cols-4 gap-5">
           {/* card */}
-          {apps.map((app) => (
-            <ProductCard key={app.id} app={app} />
+          {apps.map((product) => (
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
         <button onClick={()=> navigate('/apps')} className="bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white rounded-lg px-6 py-2 font-semibold flex gap-3 mx-auto ">
