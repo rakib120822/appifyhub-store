@@ -15,16 +15,20 @@ import {
   YAxis,
 } from "recharts";
 import {  useState } from "react";
+import { toast } from "react-toastify";
 
 
 
 
 function AppDetails() {
-  const [isDisable,setIsDisable] = useState(false);
-  const params = useParams();
-  const { products, loading, error } = useFetchData();
   
-  const { id } = params;
+  const params = useParams();
+   const { id } = params;
+  const { products, loading, error } = useFetchData();
+   const existingInstallList = JSON.parse(localStorage.getItem("installedApp")) || [];
+   const isInstall = existingInstallList.includes(Number(id));
+  const [isDisable,setIsDisable] = useState(isInstall);
+ 
   if (loading)
     return <h1 className="text-center text-3xl font-bold mt-10">Loading...</h1>;
   if (error) return error;
@@ -49,7 +53,8 @@ function AppDetails() {
     description,
   } = app;
   const revRatings = [...ratings].reverse();
-  const existingInstallList = JSON.parse(localStorage.getItem("installedApp")) || [];
+ 
+  
   const handleInstall =(id)=> {
     let updatedInstallList = [];
     if(existingInstallList.length !==0){
@@ -60,7 +65,9 @@ function AppDetails() {
     updatedInstallList = JSON.stringify(updatedInstallList)
     localStorage.setItem("installedApp",updatedInstallList);
     setIsDisable(true);
+    toast("Installed!");
   }
+
 
   return (
     <div className="max-w-[1200px] mx-auto">
@@ -104,7 +111,7 @@ function AppDetails() {
           </div>
           <div className="text-center">
             <button onClick={()=> handleInstall(app.id)} className={`btn bg-[#00d390] text-white font-bold ${isDisable?" btn-disabled":""}`}>
-              Install Now ({size} MB)
+              {isDisable? "Installed ": `Install Now (${size} MB)`}
             </button>
           </div>
         </div>

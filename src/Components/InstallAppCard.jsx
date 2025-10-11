@@ -1,5 +1,6 @@
 
 
+import { toast } from "react-toastify";
 import downloadIcon from "../assets/icon-downloads.png";
 import ratingIcon from "../assets/icon-ratings.png";
 
@@ -14,6 +15,7 @@ function InstallAppCard({installApp,setInstalledList}) {
         let updatedInstallList = existingInstallList.filter(installAppId=> installAppId !== id);
         localStorage.setItem("installedApp",JSON.stringify(updatedInstallList));
         setInstalledList(updatedInstallList)
+        toast("Uninstalled!")
     }
   return (
     <div className="flex justify-between items-center   p-3 rounded-2xl shadow-lg">

@@ -4,12 +4,17 @@ import heroImg from "../../assets/hero.png";
 import ProductCard from "../../Components/ProductCard";
 import useFetchData from "../../hooks/useProductData";
 import { useNavigate } from "react-router";
+import { FadeLoader } from "react-spinners";
+import Loader from "../../Loader/Loader";
 
 function Home() {
   const navigate = useNavigate();
-  const { products } = useFetchData();
+  const { products,loading } = useFetchData();
 
   const apps = products.slice(0, 8);
+  if(loading){
+    return <Loader/>
+  }
 
   return (
     <div>

@@ -3,6 +3,8 @@ import useFetchData from "../../hooks/useProductData";
 import ProductCard from "../../Components/ProductCard";
 import { useNavigate } from "react-router";
 
+import Loader from "../../Loader/Loader";
+
 function Products() {
   const navigate = useNavigate();
   const [searchApp, setSearchApp] = useState("");
@@ -18,6 +20,9 @@ function Products() {
       navigate("/noapps");
     }
   }, [search, allProducts.length, loading, navigate]);
+  if(loading){
+    return <Loader/>
+  }
 
   return (
     <div className="max-w-[1200px] mx-auto  my-20 p-4 md:p-3 lg:p-2">
