@@ -5,7 +5,6 @@ import Products from "../Pages/Products/Products";
 import InstallationPge from "../Pages/Installation/InstallationPage";
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import AppErrorPage from "../Pages/ErrorPage/AppErrorPage";
-import { Component } from "lucide-react";
 import AppDetails from "../Pages/AppDetails/AppDetails";
 
 

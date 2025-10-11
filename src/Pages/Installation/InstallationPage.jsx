@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import InstallAppCard from "../../Components/InstallAppCard";
 import useProductData from "../../hooks/useProductData";
+import AppNotAvailable from "./AppNotAvailable";
 
 function InstallationPage() {
   const [installApps, setInstallApps] = useState([]);
@@ -49,6 +50,7 @@ function InstallationPage() {
         </div>
       </div>
       <div className="flex flex-col gap-5">
+        {installApps.length === 0 && <AppNotAvailable/>}
         {installApps.map((app,index) => (
           <InstallAppCard key={index} installApp={app} setInstalledList={setInstalledList}/>
         ))}
