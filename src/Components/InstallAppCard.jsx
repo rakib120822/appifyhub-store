@@ -1,9 +1,20 @@
 
+
 import downloadIcon from "../assets/icon-downloads.png";
 import ratingIcon from "../assets/icon-ratings.png";
 
-function InstallAppCard({installApp}) {
-    const {image,title,downloads,ratingAvg,size,} = installApp;
+
+function InstallAppCard({installApp,setInstalledList}) {
+    const {image,title,downloads,ratingAvg,size,id} = installApp;
+
+
+
+    const handleUninstall = ()=>{
+        const existingInstallList = JSON.parse(localStorage.getItem("installedApp"));
+        let updatedInstallList = existingInstallList.filter(installAppId=> installAppId !== id);
+        localStorage.setItem("installedApp",JSON.stringify(updatedInstallList));
+        setInstalledList(updatedInstallList)
+    }
   return (
     <div className="flex justify-between items-center   p-3 rounded-2xl shadow-lg">
       <div className="flex gap-5">
@@ -28,7 +39,7 @@ function InstallAppCard({installApp}) {
         </div>
       </div>
       <div>
-        <button className="btn bg-[#00d390] text-white font-bold ">
+        <button onClick={handleUninstall} className="btn bg-[#00d390] text-white font-bold ">
           Uninstall
         </button>
       </div>

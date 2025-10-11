@@ -1,12 +1,13 @@
-import React from "react";
+import React, { useState } from "react";
 import InstallAppCard from "../../Components/InstallAppCard";
 import useProductData from "../../hooks/useProductData";
 
 
 function InstallationPage() {
-  const installApps = JSON.parse(localStorage.getItem("installedApp")) || [];
+  const [installApps,setInstallApps] = useState(JSON.parse(localStorage.getItem("installedApp")) || []);
   const {products} = useProductData();
-  const installedList = products.filter(product => installApps.includes(product.id));
+  const installedList = (products.filter(product => installApps.includes(product.id)));
+  
   return (
     <div className="max-w-[1200px] mx-auto flex flex-col gap-5 my-20">
       <h1 className="text-[#001931] text-5xl font-bold text-center">Your Installed Apps</h1>
@@ -30,10 +31,8 @@ function InstallationPage() {
 
       <div className="flex flex-col gap-5">
         {
-          installedList.map(installApp => <InstallAppCard key={installApp.id} installApp={installApp}/>)
+          installedList.map(installApp => <InstallAppCard key={installApp.id} installApp={installApp} setInstalledList={setInstallApps}/>)
         }
-      
-
       </div>
     </div>
   );

@@ -7,19 +7,23 @@ import {
   Bar,
   BarChart,
   CartesianGrid,
-  Legend,
+
   Rectangle,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
-import { useState } from "react";
+import {  useState } from "react";
+
+
+
 
 function AppDetails() {
+  const [isDisable,setIsDisable] = useState(false);
   const params = useParams();
   const { products, loading, error } = useFetchData();
-  const [isDisable, setIsDisable] = useState(false);
+  
   const { id } = params;
   if (loading)
     return <h1 className="text-center text-3xl font-bold mt-10">Loading...</h1>;
@@ -45,9 +49,8 @@ function AppDetails() {
     description,
   } = app;
   const revRatings = [...ratings].reverse();
-
+  const existingInstallList = JSON.parse(localStorage.getItem("installedApp")) || [];
   const handleInstall =(id)=> {
-    const existingInstallList = JSON.parse(localStorage.getItem("installedApp")) || [];
     let updatedInstallList = [];
     if(existingInstallList.length !==0){
       updatedInstallList = [...existingInstallList,id];
