@@ -23,13 +23,13 @@ function InstallAppCard({installApp,setInstalledList}) {
         <img
           src={image}
           alt="app image"
-          className="max-h-[80px] object-cover rounded-2xl"
+          className="max-h-[80px] max-w-[80px] object-cover rounded-2xl"
         />
         <div>
           <h2 className="text-[#001931] font-medium text-xl">
             {title}
           </h2>
-          <div className="flex gap-10 items-center mt-2">
+          <div className="flex gap-4 md:gap-10 items-center mt-2">
             <p className="flex gap-1 text-[#00d390] font-medium">
               <img src={downloadIcon} alt="" className="w-[20px]" /> {downloads}M
             </p>

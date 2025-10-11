@@ -15,10 +15,10 @@ function InstallationPage() {
     let updateOrder = [];
     if (type === "Low") {
 
-       updateOrder = installApps.sort((a, b) => a.size - b.size);
+       updateOrder = installApps.sort((a, b) => a.downloads - b.downloads);
       
     } else {
-      updateOrder = installApps.sort((a, b) => b.size - a.size); 
+      updateOrder = installApps.sort((a, b) => b.downloads - a.downloads); 
     }
 
     setInstallApps([...updateOrder]);

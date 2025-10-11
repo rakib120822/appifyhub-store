@@ -19,7 +19,7 @@ function ProductCard({ product }) {
         <div className="flex justify-between items-center">
           <div className="flex gap-2 items-center p-1.5 bg-[#f1f5e8] rounded-sm">
             <img src={downloadImg} alt="downloadIcon" className="w-[16px] " />{" "}
-            <span className="text-[#00d390] font-medium">{downloads}</span>
+            <span className="text-[#00d390] font-medium">{downloads}M</span>
           </div>
           <div className="flex gap-2 items-center px-2 py-1.5  bg-[#fff0e1] rounded-sm">
             <img src={ratingImg} alt="ratingIcon" className="w-[16px] " />{" "}

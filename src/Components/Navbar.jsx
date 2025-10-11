@@ -63,7 +63,7 @@ function Navbar() {
           onClick={() =>
             (window.location.href = "https://github.com/rakib120822")
           }
-          className="bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white rounded-lg px-6 py-2 font-semibold flex gap-3"
+          className="bg-[linear-gradient(125.07deg,#632EE3,#9F62F2)] text-white rounded-lg px-6 py-2 font-semibold  gap-3 hidden sm:flex"
         >
           {" "}
           <Github /> <span>Contribute</span>

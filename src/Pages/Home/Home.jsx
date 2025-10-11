@@ -98,7 +98,7 @@ function Home() {
             Explore All Trending Apps on the Market developed by us
           </p>
         </div>
-        <div className="grid grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3  lg:grid-cols-4 gap-5 p-5">
           {/* card */}
           {apps.map((product) => (
             <ProductCard key={product.id} product={product} />
