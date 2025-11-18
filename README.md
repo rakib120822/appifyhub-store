@@ -1,95 +1,100 @@
+
 ### AppifyHub
 
-AppifyHub is an app-installing website built using Vite + React, React Router, Tailwind CSS, DaisyUI, and Recharts.
-The website allows users to browse apps, search by name, add apps to install, and view app details with local storage functionality.
-
-### Live Website: http://appifyhub123.surge.sh/apps
+An app installing application
 
 ### 📝 Project Overview
 
-AppifyHub is a dynamic web application that simulates an app store experience.
-Users can browse apps, search apps by name, add apps to install, and store selections in local storage.
+AppifyHub is an app-installing website built using Vite + React, React Router, Tailwind CSS, DaisyUI, and Recharts. The website allows users to browse apps, search by name, add apps to install, and view app details with local storage functionality.
 
 ### Key Sections:
 
-Browse apps fetched from a fake JSON data in the public folder
+- Search app by name
 
-Search functionality for app names
+- Add apps to install list and unstall
 
-Add apps to install list
-
-View app details
-
-Local storage to persist installed apps
-
-### 🛠️ Technologies Used
-
-Vite + React
-
-React Router
-
-Tailwind CSS
-
-DaisyUI
-lucide icon
-
-Recharts
-
-### ✨ Key Features
-
-🌐 Fetch apps from JSON data
-
-🔍 Search apps by name
-
-🛒 Add to Install – save apps in local storage
-
-💾 Local Storage – persist app install list
-
-📊 App Details – view app information and charts using Recharts
-
-Responsive and user-friendly design
-
-### 🚀 How to Use
-
-Clone the repository:
-
-git clone <your-repo-link>
+- Local storage to persist installed apps
 
 
-Navigate to the project folder:
-
-cd appifyhub
 
 
-Install dependencies:
+## Tech Stack
 
+**Client:** Vite + React, React Router, Tailwind CSS, DaisyUI, lucide icon, Recharts
+
+
+
+
+
+##  🛠️ How to Run the Project Locally
+
+Follow these steps to run the project on your local machine:
+
+### 📌 1. Clone the repository
+```bash
+git clone https://github.com/rakib120822/appifyhub-store.git
+```
+
+### 📌 2. Navigate to the project folder
+```bash
+cd appifyhub-store
+```
+### 📌3. Install dependencies
+```bash
 npm install
-
-
-Run the development server:
-
+```
+### 📌 4. Run the local development server
+```bash
 npm run dev
+```
+### 📌5. Open in your browser
+```bash
+http://localhost:5173
+
+```
 
 
-Open the URL provided by Vite (e.g., http://localhost:5173) in a browser.
 
-### 🎯 Future Targets
+## dependencies
 
-Add authentication for personalized user experience
+```bash
+"dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "axios": "^1.12.2",
+    "lucide": "^0.545.0",
+    "lucide-react": "^0.545.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router": "^7.9.3",
+    "react-spinners": "^0.17.0",
+    "react-toastify": "^11.0.5",
+    "recharts": "^3.2.1",
+    "tailwindcss": "^4.1.14"
+  },
 
-Integrate database for persistent app data
+```
 
-Create additional pages:
 
-Contact Us
+```bash
 
-FAQ Page
+ "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "daisyui": "^5.1.28",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.22",
+    "globals": "^16.4.0",
+    "vite": "^7.1.7"
+  }
 
-About Page
+```
+## Demo
 
-Enhance interactivity and analytics with more React components and Recharts
+Live Website: http://appifyhub123.surge.sh/apps
 
-### 👨‍💻 Author
 
-Rakibul Islam Payel
-GitHub: https://github.com/rakib120822
+
+
