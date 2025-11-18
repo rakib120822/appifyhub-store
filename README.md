@@ -20,7 +20,9 @@ AppifyHub is an app-installing website built using Vite + React, React Router, T
 
 ## Tech Stack
 
-**Client:** Vite + React, React Router, Tailwind CSS, DaisyUI, lucide icon, Recharts
+**Client:** Vite + React, React Router, Tailwind CSS, DaisyUI, lucide icon, Recharts, netlify
+
+
 
 
 
@@ -93,8 +95,10 @@ http://localhost:5173
 ```
 ## Demo
 
-Live Website: http://appifyhub123.surge.sh/apps
+Live Website: https://bejewelled-kelpie-21fc5e.netlify.app/
 
 
+## Screenshots
 
+![App Screenshot](https://i.ibb.co.com/tPqq5Xqz/appify.jpg)
 
